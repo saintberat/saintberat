@@ -99,7 +99,18 @@ philosophy: "when i get bored i build projects, and most of the time they work."
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center" valign="top">
+<td width="50%" valign="top">
+
+### 🐝 [honeyshield](https://github.com/saintberat/honeyshield)
+> honeypot & canary endpoint protection for windows.
+
+- catches ransomware and stealers via kernel ETW
+- freezes malicious process trees in milliseconds
+- locks threats in an AES-256-GCM encrypted vault
+- zero .sys drivers, anti-cheat friendly
+
+</td>
+<td width="50%" valign="top">
 
 ### 🔐 [goodpass](https://github.com/saintberat/goodpass)
 > a simple yet honest password strength checker.
